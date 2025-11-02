@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HexaVerse — Underground Lab</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="glitch-bg"></div>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">HV</div>
+      <div class="brand-text">
+        <h1>HexaVerse</h1>
+        <p class="tag">"Gerçeği kodla yeniden yaz."</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#demo">Demo</a>
+      <a href="#projects">Projeler</a>
+      <a href="#contact">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="left">
+        <h2 class="typing" data-text="HexaVerse Terminal — Başlatılıyor..."></h2>
+        <p class="sub">Sanal yazılım şirketi — 0₺ bütçe, sınırsız hayal.</p>
+
+        <div class="controls">
+          <button id="startBtn" class="btn">BOOT</button>
+          <button id="resetBtn" class="btn alt">RESET</button>
+        </div>
+      </div>
+
+      <div class="right" id="terminal">
+        <div class="term-screen" id="termScreen">
+          <div class="term-lines" id="termLines"></div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-label">System Scan</div>
+          <div class="progress-bar" id="progressBar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="demo">
+      <h3>Hacker-ish Demo</h3>
+      <p>Görüntü amaçlı terminal animasyonu — zararsız ve sadece estetik.</p>
+      <div class="fake-console" id="fakeConsole">
+        <pre id="fakeOutput"></pre>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h3>Projelerimiz</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>HexaBot</h4>
+          <p>AI chat prototype — basit ve akıllı.</p>
+        </div>
+        <div class="card">
+          <h4>Phantom UI</h4>
+          <p>Cyberpunk UI kit for fast prototyping.</p>
+        </div>
+        <div class="card">
+          <h4>Terminal.js</h4>
+          <p>Terminal-style front-end effects library.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>İletişim</h3>
+      <p>GitHub: <a href="https://github.com/" target="_blank" rel="noopener">https://github.com/Onett-eng</a>
+      <p>Email: <code>mindmate60@gmail.com</code></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© HexaVerse — sadece gösterim amaçlı. Zararlı içerik yok.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
